@@ -6,7 +6,8 @@ from sqlalchemy.orm import DeclarativeBase
 load_dotenv()
 
 DATABASE_URL = os.getenv(
-    'DATABASE_URL'
+    'DATABASE_URL',
+    'postgresql+asyncpg://postgres:Km15578%21@localhost:5432/bookstore_db'
 )
 
 
